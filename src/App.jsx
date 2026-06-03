@@ -23,6 +23,8 @@ function App() {
 
   const inputs = derivedInputs(userInput);
 
+  const isDurationValid = inputs.duration >= 1;;
+
   function handleChangeValue(newValue, inputIdentifier) {
     setUserInput((prevUserInput) => {
       return {
@@ -44,6 +46,9 @@ function App() {
           <UserInput labelText="EXPECTED RETURN" inputId="expectedReturn" onChangeValue={handleChangeValue} inputValues={inputs} />
           <UserInput labelText="DURATION" inputId="duration" onChangeValue={handleChangeValue} inputValues={inputs} />
         </div>
+        {!isDurationValid && (
+          <p className="center">Please enter a duration greater than zero.</p>
+        )}
       </section>
       <section>
 

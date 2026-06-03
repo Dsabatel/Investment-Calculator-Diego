@@ -1,5 +1,6 @@
 export default function UserInput({ labelText, inputId, onChangeValue, inputValues }) {
 
+
     return (
         <div>
             <label htmlFor={inputId} >{labelText}</label>
