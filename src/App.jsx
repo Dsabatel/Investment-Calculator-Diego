@@ -1,5 +1,6 @@
 import { useState } from "react";
 import UserInput from "./components/UserInput"
+import ResultsTable from "./components/ResultsTable";
 
 const INITIAL_INPUTS = {
   initialInvestment: 0,
@@ -51,7 +52,8 @@ function App() {
         )}
       </section>
       <section>
-
+        {isDurationValid && 
+        <ResultsTable inputValues={userInput} /> }
       </section>
     </main>
   )
